@@ -1,8 +1,16 @@
 {
   "ticker": "CHPY",
   "source": "https://yieldmaxetfs.com/our-etfs/chpy/",
-  "updatedAt": "2026-12-02T05:00:14.719Z",
+  "updatedAt": "2026-12-14T22:38:52.361Z",
   "distributions": [
+    {
+      "distributionPerShare": 0.3716,
+      "declaredDate": "2026-12-08",
+      "exDate": "2026-12-09",
+      "recordDate": "2026-12-09",
+      "payableDate": "2026-12-10",
+      "rocPercent": 98
+    },
     {
       "distributionPerShare": 0.3763,
       "declaredDate": "2026-12-01",
